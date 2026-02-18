@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<style>
+    #cardslids {
+        overflow-x: auto;
+        scroll-behavior: smooth;
+    }
+
+    #cardslids::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    #cardslids::-webkit-scrollbar-thumb {
+        background: blueviolet;
+        border-radius: 10px;
+    }
+
+    .card {
+        width: 350px;
+    }
+
+    .btn {
+        color: blueviolet;
+        border: 2px solid blueviolet;
+    }
+
+    .card:hover {
+        border: 2px solid blueviolet;
+
+        .card-footer .btn {
+            background-color: blueviolet;
+            color: white;
+        }
+    }
+
+    #profilecard:hover {
+        box-shadow: 5px 5px 15px 5px;
+    }
+
+
+    @media (max-width: 568px) {
+
+        #page5main {
+            flex-direction: column !important;
+            align-items: center;
+        }
+
+        #page5card1,
+        #page5card2,
+        #page5card3 {
+            width: 95vw !important;
+            /* full width */
+            height: auto !important;
+            /* height auto */
+        }
+
+        #page5card1 img,
+        #page5card2 img,
+        #page5card3 img {
+            height: 250px !important;
+            /* fixed image height */
+            object-fit: cover;
+        }
+
+    }
+
+    @media (max-width: 568px) {
+        #page5main {
+            gap: 20px;
+        }
+    }
+</style>
+
+<body>
+    <div class="container-fluid p-0 ">
+        <nav class="navbar navbar-expand-md m-0 fixed-top " style="background-color: rgba(246, 247, 247, 0.528);">
+            <div class="container-fluid d-flex justify-content-sm-evenly position-relative">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div>
+                    <a class="navbar-brand fs-1" href="#">BUI<span style="color: blueviolet;"><b>LD</b></span>ING</a>
+                </div>
+
+                <div class="collapse navbar-collapse justify-content-center  " id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4 ">
+                        <li class="nav-item">
+                            <a class="nav-link fs-4  " aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" aria-current="page" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" aria-current="page" href="#">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" aria-current="page" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" aria-current="page" href="#">Our Team</a>
+                        </li>
+
+                    </ul>
+
+                    <div class="mt-2">
+                        <button class="btn " style="color: blueviolet; border: 2px solid blueviolet;">Sign Up</button>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+
+        <div id="page1" class="container-lg d-flex flex-column flex-sm-row justify-content-center  bg-danger"
+            style="margin-top: 75px;">
+            <div id="page1left bg-dark" class="container-fluid flex-grow-1 p-5 mx-auto  my-auto">
+                <h1> <span style="color: blueviolet;">We Build</span> Something</h1>
+                <h1>New And <span style="color: blueviolet;">Consistent...</span> </h1>
+                <p class="mt-2">Your Dreams and Ideas Are Transformd By Us Into Long-Lasting Engineering Buildeing </p>
+                <button class="btn m-2" style="color: blueviolet; border: 2px solid blueviolet;">Get Started</button>
+                <button class="btn m-2"
+                    style="background-color: blueviolet; border: 2px solid blueviolet; color: black;">Our
+                    Services</button>
+            </div>
+            <div id="page1right" class="container flex-grow-1  mx-auto  my-auto ">
+                <img src="https://i.pinimg.com/736x/0e/cc/f2/0eccf257c134c7dcc6fe9a82a8f46dad.jpg" alt="ironmen"
+                    class="img-fluid m-5 rounded-5  " style="height: 80% ; width: 75%;;object-fit: cover;">
+            </div>
+        </div>
+
+
+        <div id="page2" class="container-lg d-flex  flex-column p-0 flex-sm-row  ">
+            <div id="page2left" class="container  p-5   ">
+                <h1 class="">Welcome To Construction <br><span style="color: blueviolet;">Real Solution</span>
+                </h1>
+                <p class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae maxime blanditiis
+                    molestias! Deserunt eos sint nesciunt, debitis quasi aperiam. Tenetur, quisquam.</p>
+
+                <div><i class="ri-verified-badge-line fs-2 " style="color: blueviolet ;"></i> <i>Lorem ipsum dolor
+                        sit amet consectetur, adipisicing elit. Praesentium, facere nostrum.</i></div>
+                <div><i class="ri-verified-badge-line fs-2 " style="color: blueviolet ;"></i> <i>Lorem ipsum dolor
+                        sit amet consectetur, adipisicing elit. Praesentium, facere nostrum.</i></div>
+
+                <div><i class="ri-verified-badge-line fs-2 " style="color: blueviolet ;"></i> <i>Lorem ipsum dolor
+                        sit amet consectetur, adipisicing elit. Praesentium, facere nostrum.</i></div>
+                <div><i class="ri-verified-badge-line fs-2 " style="color: blueviolet ;"></i> <i>Lorem ipsum dolor
+                        sit amet consectetur, adipisicing elit. Praesentium, facere nostrum.</i></div>
+
+
+                <button class="btn mt-2" style="color: blueviolet; border: 2px solid blueviolet;">Read More <i
+                        class="ri-arrow-right-line"></i></button>
+            </div>
+            <div id="page2right" class="container    ">
+                <img src="https://i.pinimg.com/736x/cf/2a/5e/cf2a5e0aff79a6d855c17dce4b2e7351.jpg" alt="page2img"
+                    class="img-fluid m-5 rounded-5  " style="height: 80% ; width: 75%; object-fit: cover;">
+            </div>
+        </div>
+
+        <div id="page3" class="container-lg bg-danger pb-4">
+            <div id="page3header" class="container-lg pt-5 ps-4">
+                <h1>We Provide <span style="color: blueviolet;">Services</span> </h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br>
+                    Reiciendis maiores, dolores, aperiam ad vero itaque, perspiciatis <br>
+                    repudiandae temporibus vel voluptas labore?</p>
+            </div>
+            <div id="cardslids" class="container-fluid d-flex flex-nowrap  gap-2 mb-4">
+                <div class="container-sm card flex-shrink-0 ">
+                    <div class="card-header">
+                        <h1><i class="ri-community-line"></i></h1>
+                        <h1>Residential</h1>
+                    </div>
+                    <div class="card-body p-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum
+                        dolor sit amet consectetur adipisicing elit. Amet, accusantium rerum. </div>
+                    <div class="card-footer d-grid">
+                        <button class="btn  border-outlined fs-4 d-flex justify-content-between">Get Start <i
+                                class="ri-arrow-right-line"></i></button>
+                    </div>
+                </div>
+                <div class="container-sm card flex-shrink-0 ">
+                    <div class="card-header">
+                        <h1><i class="ri-community-line"></i></h1>
+                        <h1>Interior Designs</h1>
+                    </div>
+                    <div class="card-body p-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum
+                        dolor sit amet consectetur adipisicing elit. Amet, accusantium rerum. </div>
+                    <div class="card-footer d-grid">
+                        <button class="btn  border-outlined fs-4 d-flex justify-content-between">Get Start <i
+                                class="ri-arrow-right-line"></i></button>
+                    </div>
+                </div>
+                <div class="container-sm card flex-shrink-0 ">
+                    <div class="card-header">
+                        <h1><i class="ri-community-line"></i></h1>
+                        <h1>Structural Repair</h1>
+                    </div>
+                    <div class="card-body p-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum
+                        dolor sit amet consectetur adipisicing elit. Amet, accusantium rerum. </div>
+                    <div class="card-footer d-grid">
+                        <button class="btn  border-outlined fs-4 d-flex justify-content-between">Get Start <i
+                                class="ri-arrow-right-line"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="page4" class="container-lg d-flex flex-column flex-md-row mb-4">
+            <div id="page4left" class="container pt-5">
+                <h1>Here Our Satisfied <br><span style="color: blueviolet;">Client</span> Have To Say</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Ab architecto iure qui magnam corrupti!
+                    Nobis ut reprehenderit cupiditate inventore aut facere.</p>
+            </div>
+            <div id="page4right"
+                class="d-flex flex-column flex-sm-row justify-content-center align-items-center  gap-4 m-sm-5">
+                <div id="profilecard" class="d-flex  flex-column align-items-center  "
+                    style="width: 300px; border: 1px solid blueviolet; border-radius: 10px;">
+
+                    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="clint1" style="height: 100px;width: 100px; border-radius: 50%; margin: 4px 0px;">
+                    <h3>Marin</h3>
+                    <h5>Graphic designer</h5>
+                    <div class="text-warning"><i class="ri-star-s-fill"></i><i class="ri-star-s-fill"></i><i
+                            class="ri-star-s-fill"></i><i class="ri-star-s-fill"></i><i class="ri-star-s-fill"></i>
+                    </div>
+                    <p class="p-2">Lorem ipsum dolor sit amet slfd consectetur adipisicing elit. Eligendi, aut delectus?
+                    </p>
+
+                </div>
+                <div id="profilecard" class="d-flex flex-column align-items-center  "
+                    style="width: 300px;border: 1px solid blueviolet; border-radius: 10px;">
+
+                    <img src="https://images.unsplash.com/photo-1685374803522-9432ffe3caf7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDExfHx8ZW58MHx8fHx8"
+                        alt="clint1" style="height: 100px;width: 100px; border-radius: 50%; margin: 4px 0px;">
+                    <h3>Tara</h3>
+                    <h5>Web Developer</h5>
+                    <div class="text-warning"><i class="ri-star-s-fill"></i><i class="ri-star-s-fill"></i><i
+                            class="ri-star-s-fill"></i><i class="ri-star-s-fill"></i><i class="ri-star-s-fill"></i>
+                    </div>
+                    <p class="p-2">Lorem ipsum dolor sit amet slfd consectetur adipisicing elit. Eligendi, aut delectus?
+                    </p>
+
+                </div>
+            </div>
+
+
+        </div>
+        <div id="page5" class="container-lg p-4 bg-danger">
+
+
+            <div id="page5header"
+                class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+
+                <div id="page5headerleft">
+                    <h1>Latest News and Stories</h1>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Aspernatur voluptas minus recusandae facere harum.
+                    </p>
+                </div>
+
+                <div>
+                    <button class="btn" style="color:blueviolet">
+                        See All <i class="ri-logout-circle-r-line"></i>
+                    </button>
+                </div>
+            </div>
+
+
+
+            <div id="page5main" class="d-flex flex-column flex-sm-row justify-content-center gap-4 mt-4">
+
+
+                <div id="page5card1" class="card " style="height: 70vh ; width:40vw">
+                    <img src="https://images.unsplash.com/photo-1446133132410-19df4d6610a1?q=80&w=1035&auto=format&fit=crop"
+                        alt="" style="height: 70%; width: 100%;">
+                    <div class="card-body">
+                        <h5 class="card-title">Lorem ipsum dolor sit.</h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </p>
+                    </div>
+                </div>
+
+
+
+                <div id="page5rightmain" class="d-flex flex-column gap-3 ">
+
+                    <div id="page5card2" class="card" style="height: 34vh ; width:40vw">
+                        <img src="https://images.unsplash.com/photo-1474696100102-01b8519f06f3?q=80&w=2070&auto=format&fit=crop"
+                            alt="" style="height: 70%; width: 100%;">
+                        <div class="card-body">
+                            <h6 class="card-title">Lorem ipsum dolor sit.</h6>
+                            <p class="card-text small">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div id="page5card3" class="card" style="height: 34vh ; width:40vw">
+                        <img src="https://images.unsplash.com/photo-1474696100102-01b8519f06f3?q=80&w=2070&auto=format&fit=crop"
+                            alt="" style="height: 70%; width: 100%;">
+                        <div class="card-body">
+                            <h6 class="card-title">Lorem ipsum dolor sit.</h6>
+                            <p class="card-text small">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!--footer-->
+
+        <footer class="bg-light py-5">
+
+            <div class="container text-center">
+
+                <a class="navbar-brand fs-1" href="#">BUI<span style="color: blueviolet;"><b>LD</b></span>ING</a>
+
+
+
+                <ul class="nav justify-content-center mb-3">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#">Project</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#">Service</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#">Our Team</a>
+                    </li>
+                </ul>
+
+                <div class="mb-3">
+
+                    <a href="#" class="btn btn-dark rounded-circle mx-1">
+                        <i class="ri-twitter-fill"></i>
+                    </a>
+
+                    <a href="#" class="btn btn-dark rounded-circle mx-1">
+                        <i class="ri-facebook-fill"></i>
+                    </a>
+
+                    <a href="#" class="btn btn-dark rounded-circle mx-1">
+                        <i class="ri-instagram-line"></i>
+                    </a>
+
+                    <a href="#" class="btn btn-dark rounded-circle mx-1">
+                        <i class="ri-linkedin-fill"></i>
+                    </a>
+
+                </div>
+
+
+                <p class="text-muted mb-0">
+                    &copy; 2023 DesignAxeN. All Copyrights reserved
+                </p>
+
+            </div>
+
+        </footer>
+
+    </div>
+</body>
+
+</html>
